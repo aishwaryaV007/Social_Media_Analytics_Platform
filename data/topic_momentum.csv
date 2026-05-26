@@ -1,0 +1,196 @@
+year_month,topic,video_count,avg_engagement,avg_views
+2019-10,AI & Technology,1,4.38,601306.0
+2020-06,AI & Technology,1,3.26,895755.0
+2020-07,AI & Technology,1,3.96,1372180.0
+2020-08,AI & Technology,1,3.26,1376872.0
+2020-10,AI & Technology,1,4.11,348785.0
+2021-01,AI & Technology,3,2.9,1175297.333
+2021-02,AI & Technology,1,4.2,2940776.0
+2021-03,AI & Technology,1,3.96,44585.0
+2021-04,AI & Technology,3,3.6,6571946.667
+2021-05,AI & Technology,2,3.135,1348684.0
+2021-06,AI & Technology,1,3.61,28266.0
+2021-07,AI & Technology,1,4.39,502816.0
+2021-08,AI & Technology,2,2.065,805285.0
+2021-09,AI & Technology,6,3.73,506439.5
+2021-10,AI & Technology,3,4.04,1352010.667
+2021-11,AI & Technology,1,2.16,2016865.0
+2021-12,AI & Technology,3,5.14,1215931.0
+2022-02,AI & Technology,4,4.89,4987027.25
+2022-03,AI & Technology,5,6.386,659397.2
+2022-05,AI & Technology,1,3.27,625167.0
+2022-06,AI & Technology,2,7.82,810346.5
+2022-07,AI & Technology,4,6.348,1358397.75
+2022-08,AI & Technology,8,6.75,1553381.625
+2022-09,AI & Technology,7,5.791,458903.286
+2022-10,AI & Technology,3,5.023,172622.667
+2022-11,AI & Technology,9,5.084,4418165.778
+2022-12,AI & Technology,3,3.447,509342.0
+2023-01,AI & Technology,4,2.978,1104563.75
+2023-02,AI & Technology,6,4.097,2274367.5
+2023-03,AI & Technology,5,4.238,5528911.8
+2023-04,AI & Technology,7,4.454,1444004.857
+2023-05,AI & Technology,3,4.213,544088.667
+2023-06,AI & Technology,2,3.925,6136254.0
+2023-07,AI & Technology,5,5.2,774446.6
+2023-08,AI & Technology,11,2.73,707077.0
+2023-09,AI & Technology,7,2.541,482057.286
+2023-10,AI & Technology,6,2.482,2637358.333
+2023-11,AI & Technology,5,3.346,743014.4
+2023-12,AI & Technology,7,2.154,788586.286
+2024-01,AI & Technology,15,3.861,62019.667
+2024-02,AI & Technology,13,5.038,509317.923
+2024-03,AI & Technology,9,4.506,1620845.111
+2024-04,AI & Technology,5,4.754,802197.0
+2024-05,AI & Technology,14,3.45,2310539.357
+2024-06,AI & Technology,12,2.965,496331.667
+2024-07,AI & Technology,11,4.493,474921.273
+2024-08,AI & Technology,7,3.411,1232529.857
+2024-09,AI & Technology,3,3.29,67376.333
+2024-10,AI & Technology,8,5.079,315189.0
+2024-11,AI & Technology,9,4.186,1206043.556
+2024-12,AI & Technology,14,3.479,946029.357
+2025-01,AI & Technology,17,3.89,1893787.118
+2025-02,AI & Technology,10,3.821,598517.6
+2025-03,AI & Technology,12,5.246,1216386.417
+2025-04,AI & Technology,11,3.25,1130643.273
+2025-05,AI & Technology,13,2.574,1159923.462
+2025-06,AI & Technology,17,3.702,533452.647
+2025-07,AI & Technology,13,2.676,612545.0
+2025-08,AI & Technology,10,2.589,1030944.7
+2025-09,AI & Technology,22,1.787,1162759.773
+2025-10,AI & Technology,8,2.868,1033450.125
+2025-11,AI & Technology,13,2.783,432146.923
+2025-12,AI & Technology,16,2.869,269767.438
+2026-01,AI & Technology,19,4.801,370063.947
+2026-02,AI & Technology,15,2.655,1057754.467
+2026-03,AI & Technology,9,5.747,757104.111
+2026-04,AI & Technology,15,3.079,473231.133
+2026-05,AI & Technology,25,2.553,234776.16
+2022-11,Business & Startups,1,2.42,44818.0
+2022-12,Business & Startups,3,3.99,1308.0
+2023-01,Business & Startups,3,4.41,13512.333
+2023-02,Business & Startups,1,3.16,6953.0
+2023-03,Business & Startups,1,5.55,3739225.0
+2023-07,Business & Startups,1,3.13,351.0
+2023-08,Business & Startups,2,5.715,776.0
+2023-09,Business & Startups,5,21.436,135.2
+2023-10,Business & Startups,1,1.66,368168.0
+2023-11,Business & Startups,1,1.75,3884.0
+2023-12,Business & Startups,1,0.99,202.0
+2024-01,Business & Startups,2,1.125,3957.5
+2024-03,Business & Startups,10,3.943,87.1
+2024-04,Business & Startups,13,1.058,83498.615
+2024-05,Business & Startups,4,2.13,3871.25
+2024-06,Business & Startups,4,4.152,2843891.25
+2024-07,Business & Startups,2,6.15,737161.0
+2024-08,Business & Startups,2,2.61,178538.0
+2024-09,Business & Startups,8,4.222,486359.25
+2025-02,Business & Startups,1,0.0,3.0
+2025-05,Business & Startups,2,0.57,2933.5
+2025-06,Business & Startups,2,0.335,3279.0
+2025-07,Business & Startups,2,1.47,8478.0
+2025-08,Business & Startups,4,2.785,71626.25
+2025-09,Business & Startups,6,1.683,153871.833
+2025-10,Business & Startups,4,1.65,10943.75
+2025-11,Business & Startups,1,3.6,1250.0
+2026-01,Business & Startups,1,4.84,48969.0
+2026-02,Business & Startups,2,0.965,30600.0
+2026-03,Business & Startups,2,3.05,20809.0
+2026-04,Business & Startups,5,2.624,941304.2
+2026-05,Business & Startups,3,1.61,64345.0
+2025-10,Career & Skills,1,2.23,269.0
+2021-08,Finance & Wealth,1,9.6,125.0
+2021-09,Finance & Wealth,1,5.95,348386.0
+2022-08,Finance & Wealth,1,4.24,543.0
+2022-10,Finance & Wealth,1,8.2,57179.0
+2022-12,Finance & Wealth,1,5.98,351.0
+2023-03,Finance & Wealth,1,4.62,212614.0
+2023-08,Finance & Wealth,2,2.125,1509869.5
+2023-09,Finance & Wealth,4,15.155,26.0
+2023-10,Finance & Wealth,3,2.357,2002970.0
+2023-11,Finance & Wealth,1,1.75,343.0
+2023-12,Finance & Wealth,3,9.033,430232.667
+2024-03,Finance & Wealth,11,1.153,223688.545
+2024-04,Finance & Wealth,4,7.582,218940.0
+2024-06,Finance & Wealth,1,3.85,130.0
+2024-08,Finance & Wealth,5,3.46,348835.8
+2024-10,Finance & Wealth,2,3.025,3117140.5
+2024-11,Finance & Wealth,2,3.26,8249656.0
+2024-12,Finance & Wealth,1,3.09,76548.0
+2025-01,Finance & Wealth,3,4.957,1287953.667
+2025-02,Finance & Wealth,4,4.542,1030508.5
+2025-03,Finance & Wealth,4,5.07,378549.25
+2025-04,Finance & Wealth,6,2.7,2561821.0
+2025-05,Finance & Wealth,10,2.258,460021.8
+2025-06,Finance & Wealth,12,2.321,2113002.833
+2025-07,Finance & Wealth,5,2.232,358895.2
+2025-08,Finance & Wealth,5,3.23,487063.2
+2025-09,Finance & Wealth,6,2.51,3458249.333
+2025-10,Finance & Wealth,6,3.085,585920.5
+2025-12,Finance & Wealth,3,2.93,216563.0
+2026-01,Finance & Wealth,3,2.787,480677.333
+2026-02,Finance & Wealth,4,2.715,216121.5
+2026-03,Finance & Wealth,3,6.13,18062.0
+2026-04,Finance & Wealth,4,2.525,58915.0
+2026-05,Finance & Wealth,16,1.985,381637.688
+2023-09,General,2,1.605,5173.0
+2023-12,General,1,6.01,8516.0
+2024-02,General,1,1.62,3335.0
+2024-03,General,1,0.0,22.0
+2024-07,General,1,1.12,448.0
+2024-08,General,2,6.155,1540.5
+2024-09,General,2,3.17,3925.5
+2024-11,General,1,2.69,782.0
+2025-03,General,1,10.32,215040.0
+2025-06,General,1,4.25,1159606.0
+2025-07,General,1,3.53,212665.0
+2025-09,General,1,1.31,1309234.0
+2025-10,General,1,1.25,130594.0
+2026-02,General,1,5.42,27108.0
+2026-05,General,1,3.56,39067.0
+2023-02,Mental Health & Mindset,1,2.92,1678.0
+2025-07,Mental Health & Mindset,3,2.623,3062170.0
+2025-08,Mental Health & Mindset,2,1.8,2556599.5
+2025-09,Mental Health & Mindset,1,2.62,2317172.0
+2025-10,Mental Health & Mindset,2,3.305,98701.0
+2026-04,Mental Health & Mindset,1,3.71,3263652.0
+2022-07,Podcast,1,3.18,1794.0
+2023-01,Podcast,1,3.72,666128.0
+2023-03,Podcast,1,1.32,2423.0
+2023-07,Podcast,1,2.17,4152.0
+2024-05,Podcast,1,0.01,28525.0
+2024-06,Podcast,1,2.07,193.0
+2025-07,Podcast,1,2.54,47849636.0
+2026-01,Podcast,1,2.02,43284.0
+2026-02,Podcast,1,4.63,7667103.0
+2021-08,Productivity,2,5.855,1098.5
+2021-11,Productivity,1,4.39,797.0
+2022-02,Productivity,1,2.39,6959.0
+2022-11,Productivity,2,8.225,214448.5
+2022-12,Productivity,1,7.04,140588.0
+2023-08,Productivity,3,2.503,59602.0
+2023-10,Productivity,2,5.845,59754.5
+2023-12,Productivity,3,2.77,168109.667
+2024-01,Productivity,7,3.19,8148.714
+2024-02,Productivity,4,2.898,3261.5
+2024-03,Productivity,6,3.577,25275.667
+2024-04,Productivity,6,5.162,51536.0
+2024-05,Productivity,4,3.078,57324.0
+2024-06,Productivity,2,4.31,828090.0
+2024-07,Productivity,1,9.62,52.0
+2024-08,Productivity,2,4.165,139525.5
+2024-10,Productivity,2,3.285,50891.5
+2024-12,Productivity,1,0.0,52.0
+2025-01,Productivity,1,17.19,512.0
+2025-03,Productivity,1,3.64,604.0
+2025-04,Productivity,2,0.055,953.5
+2025-06,Productivity,1,0.0,16.0
+2025-07,Productivity,1,0.0,13.0
+2025-08,Productivity,3,3.55,21050.333
+2025-09,Productivity,5,1.678,16160.0
+2025-10,Productivity,3,2.097,187.667
+2025-12,Productivity,2,4.19,55533.0
+2026-01,Productivity,1,5.32,30166.0
+2026-05,Productivity,1,2.88,144600.0
+2023-06,Short-Form Content,1,3.42,1288.0

@@ -1,0 +1,13 @@
+variant,variant_label,video_count,avg_views,avg_likes,avg_comments,avg_engagement,avg_viral_score,median_views,winner
+A,With Emoji in Title,66,1789205.0,45222.0,117.0,2.761,18158.9,42494.0,False
+B,No Emoji in Title,794,846445.0,29781.0,393.0,3.699,12148.1,162446.0,True
+A,Short-Form (#Shorts),286,1263462.0,49284.0,239.0,3.565,19857.0,219496.0,False
+B,Long-Form Video,574,747064.0,21839.0,438.0,3.657,8998.3,110741.0,True
+A,Question Hook (?),85,1454476.0,52106.0,378.0,3.55,21069.2,197455.0,False
+B,Statement Hook,775,860044.0,28647.0,371.0,3.635,11681.6,143880.0,True
+A,Celebrity Name in Title,509,943834.0,32749.0,323.0,3.691,13293.5,82033.0,True
+B,No Celebrity Name,351,882488.0,28380.0,442.0,3.533,11617.4,216171.0,False
+A,Weekday Publish,652,801215.0,27195.0,350.0,3.653,11088.0,162088.0,True
+B,Weekend Publish,208,1287370.0,42785.0,440.0,3.543,17378.4,126336.0,False
+A,"Number-Led (Top 5, 3 Ways…)",68,1817009.0,70307.0,696.0,3.837,28540.5,409876.0,True
+B,Story/Statement Title,792,841677.0,27588.0,344.0,3.608,11241.6,133458.0,False

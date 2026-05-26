@@ -1,0 +1,1454 @@
+{
+  "generated_at": "2026-05-25 23:54",
+  "dataset_size": 860,
+  "weekly_strategy": {
+    "publish_on": "Tuesday",
+    "publish_at": "11:00 PM",
+    "content_topic": "Productivity",
+    "video_format": "Long-Form",
+    "title_style": "Plain Statement",
+    "quick_tip": "Create a Long-Form video on 'Productivity' using a 'Plain Statement' title. Publish on Tuesday at 11:00 PM."
+  },
+  "best_day": {
+    "best_day": "Tuesday",
+    "best_engagement": 4.34,
+    "best_avg_views": 885428,
+    "worst_day": "Thursday",
+    "day_breakdown": [
+      {
+        "dow_name": "Monday",
+        "avg_views": 547400.25,
+        "avg_engagement": 3.49,
+        "avg_comments": 158.54,
+        "video_count": 107
+      },
+      {
+        "dow_name": "Tuesday",
+        "avg_views": 885428.62,
+        "avg_engagement": 4.34,
+        "avg_comments": 364.18,
+        "video_count": 151
+      },
+      {
+        "dow_name": "Wednesday",
+        "avg_views": 766831.48,
+        "avg_engagement": 3.65,
+        "avg_comments": 260.98,
+        "video_count": 128
+      },
+      {
+        "dow_name": "Thursday",
+        "avg_views": 812025.65,
+        "avg_engagement": 3.11,
+        "avg_comments": 503.63,
+        "video_count": 129
+      },
+      {
+        "dow_name": "Friday",
+        "avg_views": 928573.53,
+        "avg_engagement": 3.54,
+        "avg_comments": 423.12,
+        "video_count": 137
+      },
+      {
+        "dow_name": "Saturday",
+        "avg_views": 821447.05,
+        "avg_engagement": 3.49,
+        "avg_comments": 495.1,
+        "video_count": 117
+      },
+      {
+        "dow_name": "Sunday",
+        "avg_views": 1886414.67,
+        "avg_engagement": 3.61,
+        "avg_comments": 370.25,
+        "video_count": 91
+      }
+    ],
+    "insight": "Post on Tuesday \u2014 4.34% avg engagement vs 3.11% on Thursday."
+  },
+  "best_hour": {
+    "best_hour": 23,
+    "best_hour_label": "11:00 PM",
+    "best_engagement": 7.08,
+    "hour_breakdown": [
+      {
+        "hour": 0,
+        "avg_views": 181875.0,
+        "avg_engagement": 4.2,
+        "video_count": 6
+      },
+      {
+        "hour": 1,
+        "avg_views": 890444.77,
+        "avg_engagement": 3.46,
+        "video_count": 13
+      },
+      {
+        "hour": 2,
+        "avg_views": 331056.0,
+        "avg_engagement": 3.84,
+        "video_count": 12
+      },
+      {
+        "hour": 3,
+        "avg_views": 710741.2,
+        "avg_engagement": 3.48,
+        "video_count": 10
+      },
+      {
+        "hour": 4,
+        "avg_views": 1984964.42,
+        "avg_engagement": 5.72,
+        "video_count": 12
+      },
+      {
+        "hour": 5,
+        "avg_views": 907617.11,
+        "avg_engagement": 2.33,
+        "video_count": 27
+      },
+      {
+        "hour": 6,
+        "avg_views": 659010.66,
+        "avg_engagement": 3.81,
+        "video_count": 35
+      },
+      {
+        "hour": 7,
+        "avg_views": 2052617.05,
+        "avg_engagement": 4.07,
+        "video_count": 19
+      },
+      {
+        "hour": 8,
+        "avg_views": 625392.37,
+        "avg_engagement": 2.82,
+        "video_count": 19
+      },
+      {
+        "hour": 9,
+        "avg_views": 2241021.94,
+        "avg_engagement": 3.28,
+        "video_count": 36
+      },
+      {
+        "hour": 10,
+        "avg_views": 201276.82,
+        "avg_engagement": 3.37,
+        "video_count": 39
+      },
+      {
+        "hour": 11,
+        "avg_views": 845252.61,
+        "avg_engagement": 2.97,
+        "video_count": 33
+      },
+      {
+        "hour": 12,
+        "avg_views": 344154.95,
+        "avg_engagement": 2.96,
+        "video_count": 43
+      },
+      {
+        "hour": 13,
+        "avg_views": 974151.89,
+        "avg_engagement": 3.51,
+        "video_count": 76
+      },
+      {
+        "hour": 14,
+        "avg_views": 1386775.93,
+        "avg_engagement": 3.63,
+        "video_count": 113
+      },
+      {
+        "hour": 15,
+        "avg_views": 958921.79,
+        "avg_engagement": 3.24,
+        "video_count": 155
+      },
+      {
+        "hour": 16,
+        "avg_views": 837659.86,
+        "avg_engagement": 3.44,
+        "video_count": 66
+      },
+      {
+        "hour": 17,
+        "avg_views": 924232.3,
+        "avg_engagement": 4.9,
+        "video_count": 33
+      },
+      {
+        "hour": 18,
+        "avg_views": 561700.56,
+        "avg_engagement": 4.31,
+        "video_count": 39
+      },
+      {
+        "hour": 19,
+        "avg_views": 210765.47,
+        "avg_engagement": 2.75,
+        "video_count": 17
+      },
+      {
+        "hour": 20,
+        "avg_views": 626544.57,
+        "avg_engagement": 1.99,
+        "video_count": 14
+      },
+      {
+        "hour": 21,
+        "avg_views": 234693.25,
+        "avg_engagement": 6.47,
+        "video_count": 16
+      },
+      {
+        "hour": 22,
+        "avg_views": 168949.88,
+        "avg_engagement": 6.61,
+        "video_count": 16
+      },
+      {
+        "hour": 23,
+        "avg_views": 640713.0,
+        "avg_engagement": 7.08,
+        "video_count": 11
+      }
+    ],
+    "insight": "Publish at 11:00 PM \u2014 data shows 7.08% avg engagement at this hour."
+  },
+  "best_format": {
+    "winner": "Long-Form",
+    "short_stats": {
+      "count": 286,
+      "avg_views": 1263461,
+      "avg_engagement": 3.57,
+      "avg_comments": 239,
+      "avg_likes": 49283,
+      "median_views": 219495
+    },
+    "long_stats": {
+      "count": 574,
+      "avg_views": 747064,
+      "avg_engagement": 3.66,
+      "avg_comments": 438,
+      "avg_likes": 21838,
+      "median_views": 110741
+    },
+    "insight": "Long-Form wins with 3.66% avg engagement vs 3.57%."
+  },
+  "best_title": {
+    "best_format": "Plain Statement",
+    "engagement": 3.98,
+    "all_formats": {
+      "Question Hook (?)": 3.55,
+      "Number-Led (Top 5\u2026)": 3.66,
+      "Hashtag Title": 3.58,
+      "Plain Statement": 3.98
+    },
+    "worst_format": "Question Hook (?)",
+    "insight": "'Plain Statement' titles generate 3.98% engagement \u2014 outperforms 'Question Hook (?)' (3.55%)."
+  },
+  "best_topic": {
+    "best_topic": "Productivity",
+    "avg_engagement": 3.72,
+    "avg_views": 64969,
+    "topic_breakdown": [
+      {
+        "topic": "Productivity",
+        "avg_engagement": 3.72,
+        "avg_views": 64969.73,
+        "avg_comments": 41.25,
+        "video_count": 71
+      },
+      {
+        "topic": "AI & Technology",
+        "avg_engagement": 3.69,
+        "avg_views": 1068145.72,
+        "avg_comments": 550.95,
+        "video_count": 511
+      },
+      {
+        "topic": "Business & Startups",
+        "avg_engagement": 3.61,
+        "avg_views": 287533.68,
+        "avg_comments": 55.37,
+        "video_count": 100
+      },
+      {
+        "topic": "Finance & Wealth",
+        "avg_engagement": 3.51,
+        "avg_views": 946072.76,
+        "avg_comments": 185.29,
+        "video_count": 139
+      },
+      {
+        "topic": "General",
+        "avg_engagement": 3.5,
+        "avg_views": 173760.83,
+        "avg_comments": 27.06,
+        "video_count": 18
+      },
+      {
+        "topic": "Mental Health & Mindset",
+        "avg_engagement": 2.73,
+        "avg_views": 2007961.3,
+        "avg_comments": 159.9,
+        "video_count": 10
+      },
+      {
+        "topic": "Podcast",
+        "avg_engagement": 2.41,
+        "avg_views": 6251470.89,
+        "avg_comments": 229.89,
+        "video_count": 9
+      }
+    ],
+    "insight": "'Productivity' content dominates with 3.72% avg engagement and 64,969 avg views."
+  },
+  "viral_coefficient": {
+    "avg_viral_coefficient": 1.1584,
+    "benchmark": "A viral coefficient above 0.5% indicates strong organic sharing potential.",
+    "top_viral_videos": [
+      {
+        "title": "Ali Abdaal - Dont Let Fall Your Business Doing This",
+        "channel": "CREATIFY",
+        "views": 4,
+        "comments": 1,
+        "viral_coefficient": 17.5
+      },
+      {
+        "title": "Motivational video | How to make money online | productivity books | Ali abdaal #shorts",
+        "channel": "Talk Ali Abdaal",
+        "views": 4,
+        "comments": 1,
+        "viral_coefficient": 17.5
+      },
+      {
+        "title": "Take Action! Start Your Business NOW! - Ali Abdaal in \"How to Make Millions in Your 20s\" #money",
+        "channel": "Your Daily Hustler",
+        "views": 4,
+        "comments": 0,
+        "viral_coefficient": 15.0
+      },
+      {
+        "title": "Start Your Own Business Achieve Financial Success - Ali Abdaal in \"How to Make Millions in Your 20s\"",
+        "channel": "Your Daily Hustler",
+        "views": 5,
+        "comments": 0,
+        "viral_coefficient": 12.0
+      },
+      {
+        "title": "The Power of Hiring a Business Coach - Ali Abdaal in \"How to Make Millions in Your 20s\" #business",
+        "channel": "Your Daily Hustler",
+        "views": 5,
+        "comments": 0,
+        "viral_coefficient": 12.0
+      }
+    ],
+    "insight": "Platform avg viral coefficient: 1.158%. Videos above this benchmark have outsized growth potential."
+  },
+  "heatmap": [
+    {
+      "dow": 0,
+      "hour": 2,
+      "avg_engagement": 1.745,
+      "count": 2,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 3,
+      "avg_engagement": 3.125,
+      "count": 2,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 4,
+      "avg_engagement": 3.05,
+      "count": 1,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 5,
+      "avg_engagement": 1.914,
+      "count": 5,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 6,
+      "avg_engagement": 2.83,
+      "count": 8,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 7,
+      "avg_engagement": 4.05,
+      "count": 1,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 8,
+      "avg_engagement": 4.225,
+      "count": 4,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 9,
+      "avg_engagement": 2.693,
+      "count": 3,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 10,
+      "avg_engagement": 3.253,
+      "count": 3,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 11,
+      "avg_engagement": 2.73,
+      "count": 8,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 12,
+      "avg_engagement": 3.632,
+      "count": 9,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 13,
+      "avg_engagement": 4.105,
+      "count": 11,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 14,
+      "avg_engagement": 3.448,
+      "count": 11,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 15,
+      "avg_engagement": 3.669,
+      "count": 15,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 16,
+      "avg_engagement": 4.464,
+      "count": 5,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 17,
+      "avg_engagement": 3.063,
+      "count": 3,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 18,
+      "avg_engagement": 6.732,
+      "count": 5,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 19,
+      "avg_engagement": 3.18,
+      "count": 3,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 20,
+      "avg_engagement": 2.25,
+      "count": 3,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 21,
+      "avg_engagement": 3.265,
+      "count": 4,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 0,
+      "hour": 22,
+      "avg_engagement": 2.56,
+      "count": 1,
+      "day_name": "Mon"
+    },
+    {
+      "dow": 1,
+      "hour": 0,
+      "avg_engagement": 7.145,
+      "count": 2,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 1,
+      "avg_engagement": 5.8,
+      "count": 3,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 2,
+      "avg_engagement": 2.91,
+      "count": 2,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 4,
+      "avg_engagement": 5.75,
+      "count": 2,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 5,
+      "avg_engagement": 0.6,
+      "count": 3,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 6,
+      "avg_engagement": 3.87,
+      "count": 4,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 7,
+      "avg_engagement": 8.957,
+      "count": 3,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 8,
+      "avg_engagement": 3.947,
+      "count": 3,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 9,
+      "avg_engagement": 3.03,
+      "count": 1,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 10,
+      "avg_engagement": 2.378,
+      "count": 6,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 11,
+      "avg_engagement": 3.958,
+      "count": 5,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 12,
+      "avg_engagement": 2.162,
+      "count": 6,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 13,
+      "avg_engagement": 3.182,
+      "count": 16,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 14,
+      "avg_engagement": 5.209,
+      "count": 18,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 15,
+      "avg_engagement": 2.82,
+      "count": 33,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 16,
+      "avg_engagement": 6.083,
+      "count": 15,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 17,
+      "avg_engagement": 8.654,
+      "count": 9,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 18,
+      "avg_engagement": 4.726,
+      "count": 7,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 19,
+      "avg_engagement": 2.475,
+      "count": 2,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 20,
+      "avg_engagement": 1.785,
+      "count": 2,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 21,
+      "avg_engagement": 5.453,
+      "count": 3,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 22,
+      "avg_engagement": 7.267,
+      "count": 3,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 1,
+      "hour": 23,
+      "avg_engagement": 4.577,
+      "count": 3,
+      "day_name": "Tue"
+    },
+    {
+      "dow": 2,
+      "hour": 1,
+      "avg_engagement": 2.023,
+      "count": 3,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 2,
+      "avg_engagement": 2.7,
+      "count": 1,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 3,
+      "avg_engagement": 2.737,
+      "count": 3,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 4,
+      "avg_engagement": 3.725,
+      "count": 2,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 5,
+      "avg_engagement": 2.183,
+      "count": 6,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 6,
+      "avg_engagement": 2.788,
+      "count": 5,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 7,
+      "avg_engagement": 6.91,
+      "count": 2,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 8,
+      "avg_engagement": 1.133,
+      "count": 3,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 9,
+      "avg_engagement": 3.481,
+      "count": 10,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 10,
+      "avg_engagement": 3.652,
+      "count": 4,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 11,
+      "avg_engagement": 2.568,
+      "count": 6,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 12,
+      "avg_engagement": 2.492,
+      "count": 4,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 13,
+      "avg_engagement": 4.261,
+      "count": 12,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 14,
+      "avg_engagement": 3.288,
+      "count": 20,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 15,
+      "avg_engagement": 2.923,
+      "count": 19,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 16,
+      "avg_engagement": 2.11,
+      "count": 4,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 17,
+      "avg_engagement": 3.635,
+      "count": 2,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 18,
+      "avg_engagement": 3.367,
+      "count": 7,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 19,
+      "avg_engagement": 3.663,
+      "count": 3,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 20,
+      "avg_engagement": 0.93,
+      "count": 2,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 21,
+      "avg_engagement": 12.575,
+      "count": 4,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 22,
+      "avg_engagement": 10.08,
+      "count": 3,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 2,
+      "hour": 23,
+      "avg_engagement": 6.19,
+      "count": 3,
+      "day_name": "Wed"
+    },
+    {
+      "dow": 3,
+      "hour": 0,
+      "avg_engagement": 3.58,
+      "count": 1,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 1,
+      "avg_engagement": 1.715,
+      "count": 2,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 2,
+      "avg_engagement": 5.27,
+      "count": 2,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 3,
+      "avg_engagement": 1.755,
+      "count": 2,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 4,
+      "avg_engagement": 2.27,
+      "count": 1,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 5,
+      "avg_engagement": 2.707,
+      "count": 3,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 6,
+      "avg_engagement": 4.13,
+      "count": 3,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 7,
+      "avg_engagement": 2.262,
+      "count": 4,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 8,
+      "avg_engagement": 2.44,
+      "count": 2,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 9,
+      "avg_engagement": 3.46,
+      "count": 3,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 10,
+      "avg_engagement": 3.426,
+      "count": 7,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 11,
+      "avg_engagement": 1.665,
+      "count": 4,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 12,
+      "avg_engagement": 2.928,
+      "count": 6,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 13,
+      "avg_engagement": 3.209,
+      "count": 12,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 14,
+      "avg_engagement": 3.625,
+      "count": 18,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 15,
+      "avg_engagement": 3.05,
+      "count": 30,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 16,
+      "avg_engagement": 2.451,
+      "count": 13,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 17,
+      "avg_engagement": 2.945,
+      "count": 6,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 18,
+      "avg_engagement": 4.67,
+      "count": 4,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 19,
+      "avg_engagement": 2.7,
+      "count": 2,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 20,
+      "avg_engagement": 4.2,
+      "count": 1,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 22,
+      "avg_engagement": 4.25,
+      "count": 2,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 3,
+      "hour": 23,
+      "avg_engagement": 2.98,
+      "count": 1,
+      "day_name": "Thu"
+    },
+    {
+      "dow": 4,
+      "hour": 0,
+      "avg_engagement": 3.66,
+      "count": 2,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 1,
+      "avg_engagement": 3.26,
+      "count": 2,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 2,
+      "avg_engagement": 8.52,
+      "count": 1,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 3,
+      "avg_engagement": 5.69,
+      "count": 1,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 4,
+      "avg_engagement": 5.245,
+      "count": 2,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 5,
+      "avg_engagement": 2.65,
+      "count": 1,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 6,
+      "avg_engagement": 5.254,
+      "count": 9,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 7,
+      "avg_engagement": 3.735,
+      "count": 4,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 8,
+      "avg_engagement": 3.003,
+      "count": 3,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 9,
+      "avg_engagement": 4.25,
+      "count": 4,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 10,
+      "avg_engagement": 2.588,
+      "count": 8,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 11,
+      "avg_engagement": 3.359,
+      "count": 7,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 12,
+      "avg_engagement": 2.851,
+      "count": 10,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 13,
+      "avg_engagement": 3.109,
+      "count": 15,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 14,
+      "avg_engagement": 3.41,
+      "count": 21,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 15,
+      "avg_engagement": 3.814,
+      "count": 20,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 16,
+      "avg_engagement": 3.584,
+      "count": 7,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 17,
+      "avg_engagement": 4.223,
+      "count": 3,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 18,
+      "avg_engagement": 4.3,
+      "count": 3,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 19,
+      "avg_engagement": 2.496,
+      "count": 5,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 20,
+      "avg_engagement": 2.178,
+      "count": 4,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 21,
+      "avg_engagement": 3.48,
+      "count": 3,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 4,
+      "hour": 22,
+      "avg_engagement": 3.0,
+      "count": 2,
+      "day_name": "Fri"
+    },
+    {
+      "dow": 5,
+      "hour": 0,
+      "avg_engagement": 0.0,
+      "count": 1,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 1,
+      "avg_engagement": 3.833,
+      "count": 3,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 2,
+      "avg_engagement": 4.53,
+      "count": 1,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 3,
+      "avg_engagement": 5.55,
+      "count": 2,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 4,
+      "avg_engagement": 9.777,
+      "count": 3,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 5,
+      "avg_engagement": 3.8,
+      "count": 5,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 6,
+      "avg_engagement": 3.81,
+      "count": 4,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 7,
+      "avg_engagement": 1.75,
+      "count": 3,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 8,
+      "avg_engagement": 1.05,
+      "count": 1,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 9,
+      "avg_engagement": 4.19,
+      "count": 2,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 10,
+      "avg_engagement": 3.912,
+      "count": 6,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 11,
+      "avg_engagement": 2.55,
+      "count": 1,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 12,
+      "avg_engagement": 3.335,
+      "count": 4,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 13,
+      "avg_engagement": 3.579,
+      "count": 8,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 14,
+      "avg_engagement": 2.791,
+      "count": 18,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 15,
+      "avg_engagement": 3.344,
+      "count": 24,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 16,
+      "avg_engagement": 1.859,
+      "count": 14,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 17,
+      "avg_engagement": 2.247,
+      "count": 3,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 18,
+      "avg_engagement": 3.19,
+      "count": 7,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 19,
+      "avg_engagement": 3.19,
+      "count": 1,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 20,
+      "avg_engagement": 0.0,
+      "count": 1,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 21,
+      "avg_engagement": 6.655,
+      "count": 2,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 22,
+      "avg_engagement": 11.805,
+      "count": 2,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 5,
+      "hour": 23,
+      "avg_engagement": 9.07,
+      "count": 1,
+      "day_name": "Sat"
+    },
+    {
+      "dow": 6,
+      "hour": 2,
+      "avg_engagement": 3.51,
+      "count": 3,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 4,
+      "avg_engagement": 4.58,
+      "count": 1,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 5,
+      "avg_engagement": 2.185,
+      "count": 4,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 6,
+      "avg_engagement": 3.13,
+      "count": 2,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 7,
+      "avg_engagement": 1.635,
+      "count": 2,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 8,
+      "avg_engagement": 2.187,
+      "count": 3,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 9,
+      "avg_engagement": 2.798,
+      "count": 13,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 10,
+      "avg_engagement": 4.932,
+      "count": 5,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 11,
+      "avg_engagement": 4.17,
+      "count": 2,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 12,
+      "avg_engagement": 3.062,
+      "count": 4,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 13,
+      "avg_engagement": 2.765,
+      "count": 2,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 14,
+      "avg_engagement": 3.62,
+      "count": 7,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 15,
+      "avg_engagement": 3.617,
+      "count": 14,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 16,
+      "avg_engagement": 2.756,
+      "count": 8,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 17,
+      "avg_engagement": 4.329,
+      "count": 7,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 18,
+      "avg_engagement": 3.972,
+      "count": 6,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 19,
+      "avg_engagement": 0.26,
+      "count": 1,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 20,
+      "avg_engagement": 2.73,
+      "count": 1,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 22,
+      "avg_engagement": 4.333,
+      "count": 3,
+      "day_name": "Sun"
+    },
+    {
+      "dow": 6,
+      "hour": 23,
+      "avg_engagement": 11.17,
+      "count": 3,
+      "day_name": "Sun"
+    }
+  ]
+}

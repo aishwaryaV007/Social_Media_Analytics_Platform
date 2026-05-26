@@ -1,0 +1,20 @@
+keyword,theme,recent_mentions,older_mentions,volume_growth_pct,engagement_growth_pct,trend_score,status,recent_avg_engagement,recent_avg_views
+burnout,Mental Health,2,4,-50.0,121.7,35.9,🔥 Emerging,4.545,46
+productivity,Productivity,8,137,-94.2,122.3,14.1,📈 Growing,7.926,36309
+focus,Productivity,1,10,-90.0,55.8,-17.1,➡️  Stable,3.48,236081
+mindset,Mindset,3,14,-78.6,43.9,-17.3,➡️  Stable,3.433,2529411
+habit,Productivity,2,7,-71.4,23.3,-24.1,📉 Fading,3.255,138862
+career,Career,2,3,-33.3,-19.8,-26.5,📉 Fading,2.49,329898
+motivation,Mindset,11,44,-75.0,7.5,-33.8,📉 Fading,3.488,1202888
+ai,Technology,20,86,-76.7,-9.9,-43.3,📉 Fading,2.725,588014
+startup,Business,17,41,-58.5,-36.0,-47.2,📉 Fading,2.298,222464
+money,Finance,5,39,-87.2,-38.5,-62.8,📉 Fading,2.772,470539
+invest,Finance,2,15,-86.7,-42.0,-64.3,📉 Fading,2.54,117356
+job,Career,1,12,-91.7,-56.8,-74.2,📉 Fading,1.73,121401
+anxiety,Mental Health,0,1,-100.0,-100.0,-100.0,📉 Fading,0.0,0
+stress,Mental Health,0,1,-100.0,-100.0,-100.0,📉 Fading,0.0,0
+procrastination,Mindset,0,2,-100.0,-100.0,-100.0,📉 Fading,0.0,0
+failure,Business,0,1,-100.0,-100.0,-100.0,📉 Fading,0.0,0
+salary,Finance,0,1,-100.0,-100.0,-100.0,📉 Fading,0.0,0
+entrepreneur,Business,0,30,-100.0,-100.0,-100.0,📉 Fading,0.0,0
+tech,Technology,0,5,-100.0,-100.0,-100.0,📉 Fading,0.0,0

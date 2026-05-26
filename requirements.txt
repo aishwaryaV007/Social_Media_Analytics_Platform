@@ -1,0 +1,23 @@
+# Streamlit Dashboard and UI
+streamlit>=1.35.0
+plotly>=5.20.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Data Science and Analytics
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Machine Learning & Modeling
+scikit-learn>=1.4.0
+statsmodels>=0.14.0
+joblib>=1.4.0
+
+# Natural Language Processing (NLP)
+nltk>=3.8.0
+textblob>=0.18.0
+
+# YouTube Data API and Network
+google-api-python-client>=2.120.0
+requests>=2.31.0
+python-dotenv>=1.0.0

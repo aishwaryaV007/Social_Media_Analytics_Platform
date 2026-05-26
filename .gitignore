@@ -1,5 +1,33 @@
+# Virtual Environment
 .venv/
-.idea/
+venv/
+ENV/
+
+# Python Cache and Compiled Files
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDE and Project Settings
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Environment Secrets
 .env
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Local Operating System Files
+Thumbs.db
+.DS_Store
+
+# User-specific log files
+*.log
